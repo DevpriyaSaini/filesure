@@ -1,0 +1,24 @@
+node_modules
+dist
+*.local
+*.tsbuildinfo
+
+# Video production files, scripts, captions, and exported kits
+/FileSure-video/
+/FileSure-*.zip
+
+# Local video and voice recordings
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mpeg
+*.mpg
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.opus
+*.flac
+*.amr

@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --color-page: #f6f7f9;
+  --color-ink: #0f172a;
+  --color-ink-2: #334155;
+  --color-muted: #5b6475;
+  --color-line: #e3e7ed;
+  --color-line-strong: #cfd6df;
+
+  --color-brand: #1e3a8a;
+  --color-brand-600: #1d4ed8;
+  --color-brand-50: #eef3fd;
+
+  /* chart series (validated categorical slot 1) and the loss pole */
+  --color-series: #257de0;
+  --color-loss: #ec4647;
+  --color-loss-text: #b42318;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 72px;
+  }
+  body {
+    @apply bg-page text-ink antialiased;
+    font-feature-settings: 'cv11';
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-600);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  summary {
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+/* Recharts: no focus box around the whole chart; bars show their own state */
+.recharts-wrapper:focus,
+.recharts-surface:focus {
+  outline: none;
+}
+.recharts-wrapper:focus-visible {
+  outline: 2px solid var(--color-brand-600);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
